@@ -1,0 +1,73 @@
+company,quarter,year,lob,period,check_name,status,expected,actual,delta,note,source_file
+BGIL,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_BajajGeneral.pdf
+ICICILombard,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,LT_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,NL12_Q4_FY26_ICICILombard.pdf

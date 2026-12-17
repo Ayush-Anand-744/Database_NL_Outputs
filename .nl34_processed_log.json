@@ -1,0 +1,1185 @@
+{
+  "version": 1,
+  "processed": {
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_BajajGeneral.pdf": {
+      "file_hash": "8b7a2e862479f2dba2a5124b75b33bdc",
+      "processed_at": "2026-06-17T17:24:20.888572",
+      "company_key": "bajaj_allianz",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_GoDigit.pdf": {
+      "file_hash": "7204dc4779c888965ceaba851fd1f4b1",
+      "processed_at": "2026-06-17T17:24:29.329343",
+      "company_key": "go_digit",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_HDFCErgo.pdf": {
+      "file_hash": "dbd5d3eeba07c0d17bffdd5ce3664bce",
+      "processed_at": "2026-06-17T17:24:35.631980",
+      "company_key": "hdfc_ergo",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_ICICILombard.pdf": {
+      "file_hash": "f60c41fac6421e2db152bb82f8aa327f",
+      "processed_at": "2026-06-17T17:24:42.532308",
+      "company_key": "icici_lombard",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_Kshema.pdf": {
+      "file_hash": "5fcddb7629d369b4ab876456beb8935b",
+      "processed_at": "2026-06-17T17:24:44.200551",
+      "company_key": "kshema_general",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_NationalInsurance.pdf": {
+      "file_hash": "e23fea166f79bdc3988d39df51d8f8d4",
+      "processed_at": "2026-06-17T17:24:45.781881",
+      "company_key": "national_insurance",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_OrientalInsurance.pdf": {
+      "file_hash": "51ee6ce6721ce9aba236943d5a16e347",
+      "processed_at": "2026-06-17T17:24:48.562131",
+      "company_key": "oriental_insurance",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_RahejaQBE.pdf": {
+      "file_hash": "b15c55d96f5dd6de1470f5f6746a27c0",
+      "processed_at": "2026-06-17T17:24:53.206096",
+      "company_key": "raheja_qbe",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_RoyalSundaram.pdf": {
+      "file_hash": "8cea7be5ba120468b1c3df037aebc923",
+      "processed_at": "2026-06-17T17:24:57.872742",
+      "company_key": "royal_sundaram",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_TataAIG.pdf": {
+      "file_hash": "71934b0c804989deaa4ae05a10b17d56",
+      "processed_at": "2026-06-17T17:25:01.512540",
+      "company_key": "tata_aig",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_UnitedIndia.pdf": {
+      "file_hash": "958117e4623ab694d1c2418b5de51c22",
+      "processed_at": "2026-06-17T17:25:07.575795",
+      "company_key": "united_india",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_UniversalSompo.pdf": {
+      "file_hash": "9d4b7f4da589bdeaf85eb8fcc61d1c3a",
+      "processed_at": "2026-06-17T17:25:11.733792",
+      "company_key": "universal_sompo",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_Zuno.pdf": {
+      "file_hash": "6e60f1ea0fde8aa25dea1fb633f1bdf1",
+      "processed_at": "2026-06-17T17:25:17.043672",
+      "company_key": "zuno",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\NL34\\NL34_Q1_FY26_ZurichKotak.pdf": {
+      "file_hash": "9c46f19a3b5652bed7981fbf47e6304b",
+      "processed_at": "2026-06-17T17:25:23.788017",
+      "company_key": "zurich_kotak",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_Acko.pdf": {
+      "file_hash": "af209872ee14d24d2d723a5aa52873b5",
+      "processed_at": "2026-06-17T17:25:27.068340",
+      "company_key": "acko",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_AdityaBirla.pdf": {
+      "file_hash": "df44ce3331b997cbf0b7783596e45fc8",
+      "processed_at": "2026-06-17T17:25:28.638144",
+      "company_key": "aditya_birla_health",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_AIC.pdf": {
+      "file_hash": "d55fe6f10cc79eff78fc5068be56f521",
+      "processed_at": "2026-06-17T17:25:29.040408",
+      "company_key": "aic",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_CareHealth.pdf": {
+      "file_hash": "d2cb7232d87eb7789a6a36b365cc3e78",
+      "processed_at": "2026-06-17T17:25:29.384595",
+      "company_key": "care_health",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_CholaMandalam.pdf": {
+      "file_hash": "bba066d2d7c3eec8001bf3ba06f13a90",
+      "processed_at": "2026-06-17T17:25:29.913639",
+      "company_key": "chola_ms",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_ECGC.pdf": {
+      "file_hash": "ab20e91b3f61941efb89b07fc60ddabc",
+      "processed_at": "2026-06-17T17:25:31.918020",
+      "company_key": "ecgc",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_FutureGenerali.pdf": {
+      "file_hash": "da88417f63aca90629c45a7513a51f49",
+      "processed_at": "2026-06-17T17:25:33.091139",
+      "company_key": "future_generali",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_GalaxyHealth.pdf": {
+      "file_hash": "4f4bd012d1f69e325609808ced65158d",
+      "processed_at": "2026-06-17T17:25:34.520642",
+      "company_key": "galaxy_health",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_IffcoTokio.pdf": {
+      "file_hash": "cf65022746b4b2f307d66dc35f9627a9",
+      "processed_at": "2026-06-17T17:25:37.113261",
+      "company_key": "iffco_tokio",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_IndusindGeneral.pdf": {
+      "file_hash": "71513ffea1486e05cced1dab4184add2",
+      "processed_at": "2026-06-17T17:25:39.164943",
+      "company_key": "indusind_general",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_LibertyGeneral.pdf": {
+      "file_hash": "d14cc2eef659ea41ae4af389376591ab",
+      "processed_at": "2026-06-17T17:25:39.574867",
+      "company_key": "liberty_general",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_MagmaGeneral.pdf": {
+      "file_hash": "7daae1226638d0337428020ea256c3fe",
+      "processed_at": "2026-06-17T17:25:40.854508",
+      "company_key": "magma_hdi",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_ManipalCigna.pdf": {
+      "file_hash": "3e5ae3a449941a60827712277bd69d6e",
+      "processed_at": "2026-06-17T17:25:41.427055",
+      "company_key": "manipal_cigna",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_NarayanaHealth.pdf": {
+      "file_hash": "e862ae9be0db85baa9ebd82e470f5fa6",
+      "processed_at": "2026-06-17T17:25:41.613480",
+      "company_key": "narayana_health",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_NaviGeneral.pdf": {
+      "file_hash": "862e06be5c98aa998ea7c9e630a0aa61",
+      "processed_at": "2026-06-17T17:25:42.493291",
+      "company_key": "navi_general",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_NewIndia.pdf": {
+      "file_hash": "c132510722e741fc26d68a38af45c294",
+      "processed_at": "2026-06-17T17:25:47.321950",
+      "company_key": "new_india",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_NivaBupa.pdf": {
+      "file_hash": "85532d16970772dc1be72b75fdfafbd8",
+      "processed_at": "2026-06-17T17:25:47.787221",
+      "company_key": "niva_bupa",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_SBIGeneral.pdf": {
+      "file_hash": "1eb45ad9faec2f66c8be5a10703a1424",
+      "processed_at": "2026-06-17T17:25:49.020872",
+      "company_key": "sbi_general",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_ShriramGeneral.pdf": {
+      "file_hash": "68121599eb17f7b82b022ce348f7a4a9",
+      "processed_at": "2026-06-17T17:25:53.583653",
+      "company_key": "shriram_general",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q1\\Consolidated\\Consolidated_Q1_FY26_StarHealth.pdf": {
+      "file_hash": "b3ef895e2cd24bbc024afefa6a4f135a",
+      "processed_at": "2026-06-17T17:25:55.814721",
+      "company_key": "star_health",
+      "quarter": "Q1",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_BajajGeneral.pdf": {
+      "file_hash": "8d7c8c39c3f4cdd7060e054d7f7848c5",
+      "processed_at": "2026-06-17T17:26:03.967502",
+      "company_key": "bajaj_allianz",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_GoDigit.pdf": {
+      "file_hash": "15cdf93b45cab38561de6d64696531ed",
+      "processed_at": "2026-06-17T17:26:12.383520",
+      "company_key": "go_digit",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_HDFCErgo.pdf": {
+      "file_hash": "451935ea00724a6c405a7e472316c19d",
+      "processed_at": "2026-06-17T17:26:18.897327",
+      "company_key": "hdfc_ergo",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_ICICILombard.pdf": {
+      "file_hash": "bc7a104b6c4c9a02ed50b64075df95b5",
+      "processed_at": "2026-06-17T17:26:26.262046",
+      "company_key": "icici_lombard",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_Kshema.pdf": {
+      "file_hash": "3588f71b181507cd2b1052a6eafe91ae",
+      "processed_at": "2026-06-17T17:26:28.241666",
+      "company_key": "kshema_general",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_NationalInsurance.pdf": {
+      "file_hash": "e8f401dc812856d41d495f2fb1354479",
+      "processed_at": "2026-06-17T17:26:30.822151",
+      "company_key": "national_insurance",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_OrientalInsurance.pdf": {
+      "file_hash": "a1fa60e0857134ec42d1422a00381e66",
+      "processed_at": "2026-06-17T17:26:33.602777",
+      "company_key": "oriental_insurance",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_RahejaQBE.pdf": {
+      "file_hash": "a6e4f52cce88cfbd11e249c05858bd72",
+      "processed_at": "2026-06-17T17:26:38.560924",
+      "company_key": "raheja_qbe",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_RoyalSundaram.pdf": {
+      "file_hash": "bb816959c70e41a16fa5a026519bd0cf",
+      "processed_at": "2026-06-17T17:26:43.692662",
+      "company_key": "royal_sundaram",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_TataAIG.pdf": {
+      "file_hash": "5eacd74c7be15779be56363a12baf8d7",
+      "processed_at": "2026-06-17T17:26:47.453362",
+      "company_key": "tata_aig",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_UnitedIndia.pdf": {
+      "file_hash": "bd8b187fbe0b11edcd78d5558f68a940",
+      "processed_at": "2026-06-17T17:26:50.446188",
+      "company_key": "united_india",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_UniversalSompo.pdf": {
+      "file_hash": "ff3c526c791db0d89dde77ce4040661a",
+      "processed_at": "2026-06-17T17:26:54.518318",
+      "company_key": "universal_sompo",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_Zuno.pdf": {
+      "file_hash": "6017b7d2b69b5d2d26015c6b7631bfe6",
+      "processed_at": "2026-06-17T17:26:59.909255",
+      "company_key": "zuno",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\NL34\\NL34_Q2_FY26_ZurichKotak.pdf": {
+      "file_hash": "8c169d49b7d60807775f82d7e50ac73d",
+      "processed_at": "2026-06-17T17:27:03.408452",
+      "company_key": "zurich_kotak",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_Acko.pdf": {
+      "file_hash": "3ec25731160a5f2800facfa80d9c6b73",
+      "processed_at": "2026-06-17T17:27:06.054780",
+      "company_key": "acko",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_AdityaBirla.pdf": {
+      "file_hash": "296eb31a17ead990430bfb8d5e2ff821",
+      "processed_at": "2026-06-17T17:27:08.455803",
+      "company_key": "aditya_birla_health",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_AIC.pdf": {
+      "file_hash": "3157e92079d9b2ef2e30d33e5ae323a9",
+      "processed_at": "2026-06-17T17:27:08.821820",
+      "company_key": "aic",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_CareHealth.pdf": {
+      "file_hash": "270d5f097ea821c92d6d77f3345eb10c",
+      "processed_at": "2026-06-17T17:27:09.289829",
+      "company_key": "care_health",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_CholaMandalam.pdf": {
+      "file_hash": "0f14d07e9b8f5922f8c1b02c04d9922a",
+      "processed_at": "2026-06-17T17:27:09.749746",
+      "company_key": "chola_ms",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_ECGC.pdf": {
+      "file_hash": "ab75983a7d4602d75326fb405c45a4f0",
+      "processed_at": "2026-06-17T17:27:11.705165",
+      "company_key": "ecgc",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_FutureGenerali.pdf": {
+      "file_hash": "45628ba4d8a3db670ba942e30369145b",
+      "processed_at": "2026-06-17T17:27:12.763868",
+      "company_key": "future_generali",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_GalaxyHealth.pdf": {
+      "file_hash": "b4d988caf476a96458ac2f4b77ba4420",
+      "processed_at": "2026-06-17T17:27:14.076126",
+      "company_key": "galaxy_health",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_IffcoTokio.pdf": {
+      "file_hash": "cc7e746cccd07a4111068bcc5bfbeb4a",
+      "processed_at": "2026-06-17T17:27:17.140056",
+      "company_key": "iffco_tokio",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_IndusindGeneral.pdf": {
+      "file_hash": "7fd1869ab429e0716516dd5ef17e29a9",
+      "processed_at": "2026-06-17T17:27:19.212770",
+      "company_key": "indusind_general",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_LibertyGeneral.pdf": {
+      "file_hash": "73a543ddee82ff5258dcca8fd239ed6b",
+      "processed_at": "2026-06-17T17:27:19.923156",
+      "company_key": "liberty_general",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_MagmaGeneral.pdf": {
+      "file_hash": "5ccd5e4c42b61a09d9793616a7d7395d",
+      "processed_at": "2026-06-17T17:27:21.147000",
+      "company_key": "magma_hdi",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_ManipalCigna.pdf": {
+      "file_hash": "963c97bcb6ab283c7fdc9f961b85468b",
+      "processed_at": "2026-06-17T17:27:21.818843",
+      "company_key": "manipal_cigna",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_NarayanaHealth.pdf": {
+      "file_hash": "d8a0664f2c2e69ec3023f04e07798a9f",
+      "processed_at": "2026-06-17T17:27:22.450963",
+      "company_key": "narayana_health",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_NaviGeneral.pdf": {
+      "file_hash": "8670873c69079463205f66b254c3a4a1",
+      "processed_at": "2026-06-17T17:27:23.345495",
+      "company_key": "navi_general",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_NewIndia.pdf": {
+      "file_hash": "8aef974003876a4beb9bef76dd53373d",
+      "processed_at": "2026-06-17T17:27:28.192103",
+      "company_key": "new_india",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_NivaBupa.pdf": {
+      "file_hash": "d12a0d12437fed59322abafb3540e61e",
+      "processed_at": "2026-06-17T17:27:28.810863",
+      "company_key": "niva_bupa",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_SBIGeneral.pdf": {
+      "file_hash": "c970f9b151b29680449de1775416d184",
+      "processed_at": "2026-06-17T17:27:29.359698",
+      "company_key": "sbi_general",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_ShriramGeneral.pdf": {
+      "file_hash": "52a5708da6d4b371989cd1b4c712475a",
+      "processed_at": "2026-06-17T17:27:35.932800",
+      "company_key": "shriram_general",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q2\\Consolidated\\Consolidated_Q2_FY26_StarHealth.pdf": {
+      "file_hash": "54dfb9ea8c8dafa2f926de92c481c412",
+      "processed_at": "2026-06-17T17:27:38.110114",
+      "company_key": "star_health",
+      "quarter": "Q2",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_BajajGeneral.pdf": {
+      "file_hash": "afa201d0454e6dba37bcc3340d47c2f5",
+      "processed_at": "2026-06-17T17:27:46.646954",
+      "company_key": "bajaj_allianz",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_GoDigit.pdf": {
+      "file_hash": "c04d46169fb0bfa5f6f42143e8390040",
+      "processed_at": "2026-06-17T17:27:56.186740",
+      "company_key": "go_digit",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_HDFCErgo.pdf": {
+      "file_hash": "29b67c0cfcc7e48d4cd4a076dcae9537",
+      "processed_at": "2026-06-17T17:28:02.775705",
+      "company_key": "hdfc_ergo",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_ICICILombard.pdf": {
+      "file_hash": "ea08d87357797d17a94c0a0469355b50",
+      "processed_at": "2026-06-17T17:28:11.664071",
+      "company_key": "icici_lombard",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_Kshema.pdf": {
+      "file_hash": "aa509512abab5afd4620343d66c18a20",
+      "processed_at": "2026-06-17T17:28:13.625564",
+      "company_key": "kshema_general",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_NationalInsurance.pdf": {
+      "file_hash": "c4dc6d0eb1b49a943d329733cf74c058",
+      "processed_at": "2026-06-17T17:28:16.123791",
+      "company_key": "national_insurance",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_OrientalInsurance.pdf": {
+      "file_hash": "ce442a7fabca3db1f860a7bc5d038b74",
+      "processed_at": "2026-06-17T17:28:19.101735",
+      "company_key": "oriental_insurance",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_RahejaQBE.pdf": {
+      "file_hash": "ce9aedb89a403674b1ebcc1d58dc963e",
+      "processed_at": "2026-06-17T17:28:23.928637",
+      "company_key": "raheja_qbe",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_RoyalSundaram.pdf": {
+      "file_hash": "cd6a02aabb833db9fb002df4b13f26c6",
+      "processed_at": "2026-06-17T17:28:28.835043",
+      "company_key": "royal_sundaram",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_TataAIG.pdf": {
+      "file_hash": "a0921634d8647389fe89efc71173bb0a",
+      "processed_at": "2026-06-17T17:28:32.599022",
+      "company_key": "tata_aig",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_UnitedIndia.pdf": {
+      "file_hash": "68dbe1fab704a847ddadb17422651868",
+      "processed_at": "2026-06-17T17:28:35.754615",
+      "company_key": "united_india",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_UniversalSompo.pdf": {
+      "file_hash": "74b222f634c7782a60abe7e150f39882",
+      "processed_at": "2026-06-17T17:28:39.801773",
+      "company_key": "universal_sompo",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_Zuno.pdf": {
+      "file_hash": "0ff1680bff3684b9109adfc80aabea92",
+      "processed_at": "2026-06-17T17:28:45.238460",
+      "company_key": "zuno",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\NL34\\NL34_Q3_FY26_ZurichKotak.pdf": {
+      "file_hash": "b410def455d1e48705c99ce7e53caa73",
+      "processed_at": "2026-06-17T17:28:48.751480",
+      "company_key": "zurich_kotak",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_Acko.pdf": {
+      "file_hash": "50d0080876399c467c90680e6ce6e5f8",
+      "processed_at": "2026-06-17T17:28:51.283883",
+      "company_key": "acko",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_AdityaBirla.pdf": {
+      "file_hash": "a61da81a43727da3a5af7e28a3197753",
+      "processed_at": "2026-06-17T17:28:53.826383",
+      "company_key": "aditya_birla_health",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_AIC.pdf": {
+      "file_hash": "47fe48c0dddcc48e27faa1b7f93b21fa",
+      "processed_at": "2026-06-17T17:28:54.178078",
+      "company_key": "aic",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_CareHealth.pdf": {
+      "file_hash": "70fcaae557e37c5dcfe06780d280fabe",
+      "processed_at": "2026-06-17T17:28:54.539087",
+      "company_key": "care_health",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_CholaMandalam.pdf": {
+      "file_hash": "2c09f47ce733942f5024d14df6fcae41",
+      "processed_at": "2026-06-17T17:28:55.199802",
+      "company_key": "chola_ms",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_ECGC.pdf": {
+      "file_hash": "582516a13120d29d9fba94a762325f33",
+      "processed_at": "2026-06-17T17:28:57.068390",
+      "company_key": "ecgc",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_FutureGenerali.pdf": {
+      "file_hash": "950e320dc7f2bcc6bf73a73e12e57e3f",
+      "processed_at": "2026-06-17T17:28:58.250075",
+      "company_key": "future_generali",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_GalaxyHealth.pdf": {
+      "file_hash": "b57b7c3c1ac3d26b30722d33e214ce8f",
+      "processed_at": "2026-06-17T17:28:59.714134",
+      "company_key": "galaxy_health",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_IffcoTokio.pdf": {
+      "file_hash": "6e8fd79f5581c70e571325ef27903e10",
+      "processed_at": "2026-06-17T17:29:02.846487",
+      "company_key": "iffco_tokio",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_IndusindGeneral.pdf": {
+      "file_hash": "744484a54fd4ae364e34e9f284fe0ccf",
+      "processed_at": "2026-06-17T17:29:05.928929",
+      "company_key": "indusind_general",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_LibertyGeneral.pdf": {
+      "file_hash": "b8e45908780b402fad48072c139eab00",
+      "processed_at": "2026-06-17T17:29:06.973802",
+      "company_key": "liberty_general",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_MagmaGeneral.pdf": {
+      "file_hash": "b4e30afe8c6a19ecae3dd5b67f131124",
+      "processed_at": "2026-06-17T17:29:08.154857",
+      "company_key": "magma_hdi",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_ManipalCigna.pdf": {
+      "file_hash": "1643405b9b11abe90404e2d6b9f91e76",
+      "processed_at": "2026-06-17T17:29:08.825903",
+      "company_key": "manipal_cigna",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_NarayanaHealth.pdf": {
+      "file_hash": "0a199d319a4828ae53f10e05506b2c66",
+      "processed_at": "2026-06-17T17:29:09.566165",
+      "company_key": "narayana_health",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_NaviGeneral.pdf": {
+      "file_hash": "5b098a39d7134239149a89da37be7eab",
+      "processed_at": "2026-06-17T17:29:12.114554",
+      "company_key": "navi_general",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_NewIndia.pdf": {
+      "file_hash": "57f1dbe98089519a56ba16c718c2fa2e",
+      "processed_at": "2026-06-17T17:29:17.080481",
+      "company_key": "new_india",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_NivaBupa.pdf": {
+      "file_hash": "e3c2dc378444ede744b4dca96270e5b9",
+      "processed_at": "2026-06-17T17:29:17.598986",
+      "company_key": "niva_bupa",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_SBIGeneral.pdf": {
+      "file_hash": "35dc0a36d2eeaa171b6c25a7cd93dd6e",
+      "processed_at": "2026-06-17T17:29:18.188712",
+      "company_key": "sbi_general",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_ShriramGeneral.pdf": {
+      "file_hash": "66e4f76f826eb65ca08fc955834526f6",
+      "processed_at": "2026-06-17T17:29:24.867139",
+      "company_key": "shriram_general",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q3\\Consolidated\\Consolidated_Q3_FY26_StarHealth.pdf": {
+      "file_hash": "89074db96c5d7b6d52571bf8f9841fcf",
+      "processed_at": "2026-06-17T17:29:27.295449",
+      "company_key": "star_health",
+      "quarter": "Q3",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\NL34\\NL34_Q4_FY26_ICICILombard.pdf": {
+      "file_hash": "efbd9ac5ac232b945dd3f84368cff7fe",
+      "processed_at": "2026-06-18T10:45:23.263280",
+      "company_key": "icici_lombard",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "direct",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_Acko.pdf": {
+      "file_hash": "da622c39154fad80b85aad05a75132f0",
+      "processed_at": "2026-06-18T10:45:26.532157",
+      "company_key": "acko",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_AdityaBirla.pdf": {
+      "file_hash": "39c9f8dc00d9ba2482236c505081551a",
+      "processed_at": "2026-06-18T10:45:27.655774",
+      "company_key": "aditya_birla_health",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_CareHealth.pdf": {
+      "file_hash": "a73ca78925d32cd73fcfa6af2e3f4a45",
+      "processed_at": "2026-06-18T10:45:28.929696",
+      "company_key": "care_health",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_CholaMandalam.pdf": {
+      "file_hash": "f4edfd48348aea51c7b7a7f840bd1c20",
+      "processed_at": "2026-06-18T10:45:29.668583",
+      "company_key": "chola_ms",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_ECGC.pdf": {
+      "file_hash": "d1542f4a7a75a0a95a0b70bdc8946ac9",
+      "processed_at": "2026-06-18T10:45:30.113997",
+      "company_key": "ecgc",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_GalaxyHealth.pdf": {
+      "file_hash": "fdbbdf05c3160a58217ac29d7213b32b",
+      "processed_at": "2026-06-18T10:45:31.860591",
+      "company_key": "galaxy_health",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_MagmaGeneral.pdf": {
+      "file_hash": "6765767fe54a19d81f7b859806bbbeda",
+      "processed_at": "2026-06-18T10:45:33.331219",
+      "company_key": "magma_hdi",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_ManipalCigna.pdf": {
+      "file_hash": "c955efd3bdad69750af7b6d74fd744bb",
+      "processed_at": "2026-06-18T10:45:34.022009",
+      "company_key": "manipal_cigna",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_NarayanaHealth.pdf": {
+      "file_hash": "628a030bd49722d3c289c64908d2aa3f",
+      "processed_at": "2026-06-18T10:45:34.472953",
+      "company_key": "narayana_health",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_NaviGeneral.pdf": {
+      "file_hash": "badc81a75adfc4dc8b3dc66337be32fb",
+      "processed_at": "2026-06-18T10:45:34.796414",
+      "company_key": "navi_general",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_NewIndia.pdf": {
+      "file_hash": "879e77c35db1af9a3cf5c0971d69793e",
+      "processed_at": "2026-06-18T10:45:40.559825",
+      "company_key": "new_india",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_NivaBupa.pdf": {
+      "file_hash": "ce159833a25acf84f1be5ca9fb6cd9cf",
+      "processed_at": "2026-06-18T10:45:41.351432",
+      "company_key": "niva_bupa",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_SBIGeneral.pdf": {
+      "file_hash": "b7fda14fef6a34dd47a40af403352802",
+      "processed_at": "2026-06-18T10:45:42.429594",
+      "company_key": "sbi_general",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_ShriramGeneral.pdf": {
+      "file_hash": "86e31f5942afaed45cdeb9111d7206cf",
+      "processed_at": "2026-06-18T10:45:43.423739",
+      "company_key": "shriram_general",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    },
+    "C:\\Users\\ayush\\Downloads\\downloaders-main\\downloaders-main\\outputs\\FY26\\Q4\\Consolidated\\Consolidated_Q4_FY26_StarHealth.pdf": {
+      "file_hash": "2a3715e70f5acb6071ce165118c9c15f",
+      "processed_at": "2026-06-18T10:45:47.717473",
+      "company_key": "star_health",
+      "quarter": "Q4",
+      "fiscal_year": "FY26",
+      "year_code": "202526",
+      "source_type": "consolidated",
+      "rows_written": 0
+    }
+  }
+}

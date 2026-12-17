@@ -1,0 +1,1018 @@
+company,quarter,year,lob,period,check_name,status,expected,actual,delta,note,source_file
+BGIL,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,67598,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,87,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,118,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,710,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,123,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,87445,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,569,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+BGIL,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,675988711871012123569874450,0,Extracted,NL41_Q1_FY26_BajajGeneral.pdf
+GODIGIT,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,2908,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,137,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,744,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,180,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,69650,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,670,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,29,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+GODIGIT,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_GoDigit.pdf
+HDFCERGO,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,68457,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,170,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,732,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,188,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,56704,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,995,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+HDFCERGO,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,NL41_Q1_FY26_HDFCErgo.pdf
+ICICILombard,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,63099,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,72,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,229,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,754,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,330,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,80576,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1162,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+ICICILombard,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_ICICILombard.pdf
+KSHEMA,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+KSHEMA,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_Kshema.pdf
+NIC,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,67151,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,49,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,787,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,66,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,15166,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,463,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+NIC,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_NationalInsurance.pdf
+ORIENTAL,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,50488,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,30,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,49,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,12331,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1731,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+ORIENTAL,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_OrientalInsurance.pdf
+RAHEJA_QBE,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,14,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,604,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,497,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,8,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,497,0,Extracted,NL41_Q1_FY26_RahejaQBE.pdf
+ROYAL_SUNDARAM,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,9931,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,60,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,702,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,66,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,30669,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,NL41_Q1_FY26_RoyalSundaram.pdf
+TATAAIG,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,56032,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,15,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,145,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,729,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,236,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,37741,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,307,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+TATAAIG,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,14,0,Extracted,NL41_Q1_FY26_TataAIG.pdf
+UNITEDINDIA,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,92941,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,33,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,35,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,714,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,231,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,70604,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,59,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,4559,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,399,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_UnitedIndia.pdf
+UNIVERSAL_SOMPO,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4700,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,459,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,20,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,16208,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,11,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q1_FY26_UniversalSompo.pdf
+ZUNO,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,832,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,390,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1979,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,106,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+ZUNO,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2022,0,Extracted,NL41_Q1_FY26_Zuno.pdf
+KOTAK,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,7040,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,79,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,672,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,22,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,7537,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+KOTAK,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q1_FY26_ZurichKotak.pdf
+AIC,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,67,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1575,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,14-REFERRAL_ARRANGEMENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+AIC,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,119,0,Extracted,Consolidated_Q1_FY26_AIC.pdf
+ACKO,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,23,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,47,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ACKO,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_Acko.pdf
+ADITYA_BIRLA,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,7,7,0,non_null=7 expected=7,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,151299,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,20,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,60,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,392,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,6811,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,Consolidated_Q1_FY26_AdityaBirla.pdf
+CARE_HEALTH,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,376508,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,65,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,161,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,622,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,252,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,65725,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,15,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CARE_HEALTH,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_CareHealth.pdf
+CHOLA_MS,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,10260,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,41,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,778,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,11,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,30195,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,318,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+CHOLA_MS,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_CholaMandalam.pdf
+ECGC,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,2,2,0,non_null=2 expected=2,Consolidated_Q1_FY26_ECGC.pdf
+ECGC,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_ECGC.pdf
+ECGC,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,250,0,Extracted,Consolidated_Q1_FY26_ECGC.pdf
+FUTURE_GENERALI,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,10921,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,32,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,45,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,663,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,53,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,29156,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,100,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,11,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_FutureGenerali.pdf
+GALAXY_HEALTH,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,6462,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,34,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1364,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_GalaxyHealth.pdf
+IFFCOTokio,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,13375,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,46,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,66,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,765,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,86,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,28200,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1026,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+IFFCOTokio,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,883,0,Extracted,Consolidated_Q1_FY26_IffcoTokio.pdf
+INDUSIND,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,45241,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,28,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,87,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,854,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,83,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,74859,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,629,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+INDUSIND,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,34,0,Extracted,Consolidated_Q1_FY26_IndusindGeneral.pdf
+LIBERTY,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,3048,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,23,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,724,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,22,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,15010,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,871,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+LIBERTY,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_LibertyGeneral.pdf
+MAGMA_HDI,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,3800,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,40,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,752,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,30,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,16080,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,75,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_MagmaGeneral.pdf
+MANIPAL_CIGNA,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,88940,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,24,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,74,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,462,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,155,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,14-REFERRAL_ARRANGEMENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ManipalCigna.pdf
+NARAYANA HEALTH,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q1_FY26_NarayanaHealth.pdf
+NAVI,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NAVI,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q1_FY26_NaviGeneral.pdf
+NEWINDIA,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,121726,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,45,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,57,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,741,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,240,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,122,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,3712,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,240,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NEWINDIA,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_NewIndia.pdf
+NIVABUPA,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,7,7,0,non_null=7 expected=7,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,180905,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,540,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,231,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,26072,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+NIVABUPA,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,Consolidated_Q1_FY26_NivaBupa.pdf
+SBI,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,22020,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,48,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,69,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,765,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,64,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,29994,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,23,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SBI,Q1,2627,16-MICRO_ENTITY,NO_OF_AGENTS,channel_value_presence,PASS,value,26,0,Extracted,Consolidated_Q1_FY26_SBIGeneral.pdf
+SHRIRAM,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+SHRIRAM,Q1,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_ShriramGeneral.pdf
+STAR,Q1,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,788960,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,37,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,68,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,515,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,87,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,8545,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,11,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+STAR,Q1,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q1_FY26_StarHealth.pdf
+BGIL,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,69252,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,92,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,132,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,721,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,133,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,89204,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,558,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,11,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+BGIL,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_BajajGeneral.pdf
+GODIGIT,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,3008,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,24,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,141,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,769,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,198,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,71916,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,697,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,29,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+GODIGIT,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_GoDigit.pdf
+HDFCERGO,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,72429,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,174,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,737,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,206,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,57981,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,999,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+HDFCERGO,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,15,0,Extracted,NL41_Q2_FY26_HDFCErgo.pdf
+ICICILombard,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,66213,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,73,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,239,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,765,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,356,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,81195,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1179,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+ICICILombard,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_ICICILombard.pdf
+KSHEMA,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+KSHEMA,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Kshema.pdf
+NIC,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,67803,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,48,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,789,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,67,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,15902,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,463,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+NIC,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_NationalInsurance.pdf
+ORIENTAL,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,50672,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,34,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,566,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,49,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,31,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,12931,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1730,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+ORIENTAL,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_OrientalInsurance.pdf
+RAHEJA_QBE,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,14,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,617,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,502,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,8,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_RahejaQBE.pdf
+ROYAL_SUNDARAM,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,9946,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,58,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,727,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,64,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,31485,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,63,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_RoyalSundaram.pdf
+TATAAIG,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,61568,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,157,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,751,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,260,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,39727,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,328,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+TATAAIG,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,NL41_Q2_FY26_TataAIG.pdf
+UNITEDINDIA,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,93615,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,30,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,37,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,736,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,231,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,70707,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,62,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,4847,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,401,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_UnitedIndia.pdf
+UNIVERSAL_SOMPO,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4819,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,459,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,22,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,17336,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,8,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_UniversalSompo.pdf
+ZUNO,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,837,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,408,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,2035,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,108,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,8,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+ZUNO,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q2_FY26_Zuno.pdf
+KOTAK,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,7093,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,89,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,695,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,28,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,7699,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+KOTAK,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q2_FY26_ZurichKotak.pdf
+AIC,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,2021,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,14-REFERRAL_ARRANGEMENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+AIC,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,119,0,Extracted,Consolidated_Q2_FY26_AIC.pdf
+ACKO,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,42,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ACKO,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_Acko.pdf
+ADITYA_BIRLA,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,7,7,0,non_null=7 expected=7,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,152101,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,20,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,57,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,404,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,87,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,9793,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,5,0,Extracted,Consolidated_Q2_FY26_AdityaBirla.pdf
+CARE_HEALTH,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,391645,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,61,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,166,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,622,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,262,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,69798,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CARE_HEALTH,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_CareHealth.pdf
+CHOLA_MS,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,10634,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,45,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,805,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,36929,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,319,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+CHOLA_MS,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_CholaMandalam.pdf
+ECGC,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,2,2,0,non_null=2 expected=2,Consolidated_Q2_FY26_ECGC.pdf
+ECGC,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_ECGC.pdf
+ECGC,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,253,0,Extracted,Consolidated_Q2_FY26_ECGC.pdf
+FUTURE_GENERALI,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,11258,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,32,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,44,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,664,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,56,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,29467,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,98,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_FutureGenerali.pdf
+GALAXY_HEALTH,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,8465,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,49,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1449,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_GalaxyHealth.pdf
+IFFCOTokio,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,13589,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,51,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,72,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,722,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,26750,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1057,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+IFFCOTokio,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,876,0,Extracted,Consolidated_Q2_FY26_IffcoTokio.pdf
+INDUSIND,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,46475,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,29,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,101,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,872,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,90,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,75765,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,636,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+INDUSIND,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,35,0,Extracted,Consolidated_Q2_FY26_IndusindGeneral.pdf
+LIBERTY,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,3079,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,26,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,739,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,23,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,15299,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,871,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+LIBERTY,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_LibertyGeneral.pdf
+MAGMA_HDI,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4082,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,43,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,768,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,31,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,16195,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_MagmaGeneral.pdf
+MANIPAL_CIGNA,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,94610,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,26,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,77,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,473,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,167,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,14-REFERRAL_ARRANGEMENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ManipalCigna.pdf
+NARAYANA HEALTH,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q2_FY26_NarayanaHealth.pdf
+NAVI,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NAVI,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q2_FY26_NaviGeneral.pdf
+NEWINDIA,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,123137,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,48,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,62,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,741,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,240,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,122,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,4009,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,240,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NEWINDIA,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_NewIndia.pdf
+NIVABUPA,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,7,7,0,non_null=7 expected=7,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,193555,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,24,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,75,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,544,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,266,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,27395,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+NIVABUPA,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,Consolidated_Q2_FY26_NivaBupa.pdf
+SBI,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,23167,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,56,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,76,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,795,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,31214,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,61,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SBI,Q2,2627,16-MICRO_ENTITY,NO_OF_AGENTS,channel_value_presence,PASS,value,26,0,Extracted,Consolidated_Q2_FY26_SBIGeneral.pdf
+SHRIRAM,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+SHRIRAM,Q2,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_ShriramGeneral.pdf
+STAR,Q2,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,804544,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,38,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,77,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,524,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,92,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,8514,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+STAR,Q2,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q2_FY26_StarHealth.pdf
+BGIL,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,70671,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,92,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,137,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,741,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,135,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,90952,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,545,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+BGIL,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_BajajGeneral.pdf
+GODIGIT,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,3095,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,24,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,155,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,799,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,213,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,74093,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,708,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,29,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+GODIGIT,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_GoDigit.pdf
+HDFCERGO,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,77142,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,179,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,758,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,227,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,59062,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,899,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+HDFCERGO,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,16,0,Extracted,NL41_Q3_FY26_HDFCErgo.pdf
+ICICILombard,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,68486,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,69,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,255,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,792,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,374,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,81972,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1195,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+ICICILombard,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_ICICILombard.pdf
+KSHEMA,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+KSHEMA,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Kshema.pdf
+NIC,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,68353,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,53,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,808,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,16537,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,467,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+NIC,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_NationalInsurance.pdf
+ORIENTAL,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,50838,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,36,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,564,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,49,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,30,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,13133,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1730,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+ORIENTAL,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_OrientalInsurance.pdf
+RAHEJA_QBE,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,14,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,631,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,504,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,8,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+RAHEJA_QBE,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_RahejaQBE.pdf
+ROYAL_SUNDARAM,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,9990,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,58,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,752,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,55,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,32111,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,54,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,5,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+ROYAL_SUNDARAM,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_RoyalSundaram.pdf
+TATAAIG,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,67386,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,156,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,778,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,289,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,41819,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,337,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+TATAAIG,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,NL41_Q3_FY26_TataAIG.pdf
+UNITEDINDIA,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,94186,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,31,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,42,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,753,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,231,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,254562,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,66,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,5006,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,401,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNITEDINDIA,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_UnitedIndia.pdf
+UNIVERSAL_SOMPO,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4889,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,13,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,20,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,457,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,21,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,18331,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+UNIVERSAL_SOMPO,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_UniversalSompo.pdf
+ZUNO,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,851,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,17,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,423,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,2098,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,109,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+ZUNO,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,NL41_Q3_FY26_Zuno.pdf
+KOTAK,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,7117,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,95,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,721,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,29,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,7825,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,3,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+KOTAK,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,NL41_Q3_FY26_ZurichKotak.pdf
+AIC,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,80,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,2273,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,14-REFERRAL_ARRANGEMENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+AIC,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,119,0,Extracted,Consolidated_Q3_FY26_AIC.pdf
+ACKO,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,28,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,39,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ACKO,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_Acko.pdf
+ADITYA_BIRLA,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,7,7,0,non_null=7 expected=7,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,163606,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,20,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,66,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,425,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,83,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,12825,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,Consolidated_Q3_FY26_AdityaBirla.pdf
+CARE_HEALTH,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,400370,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,59,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,171,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,624,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,279,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,72072,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CARE_HEALTH,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_CareHealth.pdf
+CHOLA_MS,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,11017,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,18,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,48,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,823,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,45261,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,319,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+CHOLA_MS,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_CholaMandalam.pdf
+ECGC,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,2,2,0,non_null=2 expected=2,Consolidated_Q3_FY26_ECGC.pdf
+ECGC,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_ECGC.pdf
+ECGC,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,253,0,Extracted,Consolidated_Q3_FY26_ECGC.pdf
+FUTURE_GENERALI,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,11598,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,33,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,43,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,687,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,65,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,29788,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,99,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+FUTURE_GENERALI,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_FutureGenerali.pdf
+GALAXY_HEALTH,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,10680,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,7,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,64,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,5,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,1431,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_GalaxyHealth.pdf
+IFFCOTokio,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,13771,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,53,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,76,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,744,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,88,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,26457,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,976,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+IFFCOTokio,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,773,0,Extracted,Consolidated_Q3_FY26_IffcoTokio.pdf
+INDUSIND,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,47382,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,30,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,106,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,880,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,101,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,76483,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,643,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+INDUSIND,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,35,0,Extracted,Consolidated_Q3_FY26_IndusindGeneral.pdf
+LIBERTY,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,3115,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,23,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,664,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,20,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,15602,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,871,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+LIBERTY,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_LibertyGeneral.pdf
+MAGMA_HDI,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4381,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,47,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,783,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,35,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,16380,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,79,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_MagmaGeneral.pdf
+MANIPAL_CIGNA,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,10,10,0,non_null=10 expected=10,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,100506,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,28,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,79,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,482,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,188,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,9,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,14-REFERRAL_ARRANGEMENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ManipalCigna.pdf
+NARAYANA HEALTH,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,5,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NARAYANA HEALTH,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,2,0,Extracted,Consolidated_Q3_FY26_NarayanaHealth.pdf
+NAVI,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,12,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NAVI,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q3_FY26_NaviGeneral.pdf
+NEWINDIA,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,124724,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,48,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,68,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,741,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,240,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,122,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,4331,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,240,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NEWINDIA,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_NewIndia.pdf
+NIVABUPA,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,7,7,0,non_null=7 expected=7,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,209699,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,25,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,86,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,563,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,274,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,28906,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+NIVABUPA,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,10,0,Extracted,Consolidated_Q3_FY26_NivaBupa.pdf
+SBI,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,11,11,0,non_null=11 expected=11,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,24062,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,59,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,83,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,818,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,05-MICRO_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,4,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,87,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,32326,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,66,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,19,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SBI,Q3,2627,16-MICRO_ENTITY,NO_OF_AGENTS,channel_value_presence,PASS,value,26,0,Extracted,Consolidated_Q3_FY26_SBIGeneral.pdf
+SHRIRAM,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+SHRIRAM,Q3,2627,09-COMMON_SERVICE_CENTERS_(CSC),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_ShriramGeneral.pdf
+STAR,Q3,2627,ALL,NO_OF_AGENTS,channel_coverage,PASS,9,9,0,non_null=9 expected=9,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,01-INDIVIDUAL_AGENTS,NO_OF_AGENTS,channel_value_presence,PASS,value,818649,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,02-CORPORATE AGENTS-BANKS,NO_OF_AGENTS,channel_value_presence,PASS,value,36,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,03-CORPORATE AGENTS-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,78,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,04-BROKERS,NO_OF_AGENTS,channel_value_presence,PASS,value,515,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,10-INSURANCE_MARKETING_FIRM,NO_OF_AGENTS,channel_value_presence,PASS,value,100,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,11-POINT_OF_SALES_PERSON_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,8480,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,12-MISP_(DIRECT),NO_OF_AGENTS,channel_value_presence,PASS,value,0,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,13-WEB_AGGREGATORS,NO_OF_AGENTS,channel_value_presence,PASS,value,6,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf
+STAR,Q3,2627,15-OTHERS,NO_OF_AGENTS,channel_value_presence,PASS,value,1,0,Extracted,Consolidated_Q3_FY26_StarHealth.pdf

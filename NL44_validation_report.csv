@@ -1,0 +1,54 @@
+company,quarter,year,period,check_name,status,expected,actual,delta,note
+ICICI Lombard General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_mtp_premium' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+Aditya Birla Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Aditya Birla Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Aditya Birla Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_mtp_premium' is missing
+Aditya Birla Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Aditya Birla Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+Care Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Care Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Care Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Care Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+ECGC Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+ECGC Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+ECGC Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+ECGC Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+Galaxy Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Galaxy Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Galaxy Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Galaxy Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+Magma General Insurance Limited,Q4,20252026,For the Quarter,TOTAL_SUM_MTP_QTR,PASS,43728.0,43727.0,1.0,
+Magma General Insurance Limited,Q4,20252026,Upto the Quarter,TOTAL_SUM_MTP_YTD,PASS,156324.0,156325.0,1.0,
+ManipalCigna Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+Narayana Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Narayana Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Narayana Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_mtp_premium' is missing
+Narayana Health Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Navi General Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Navi General Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Navi General Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_mtp_premium' is missing
+Navi General Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Navi General Insurance Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+The New India Assurance Company,Q4,20252026,For the Quarter,TOTAL_SUM_MTP_QTR,PASS,202415.44999999998,202415.45,2.9103830456733704e-11,
+The New India Assurance Company,Q4,20252026,Upto the Quarter,TOTAL_SUM_MTP_YTD,PASS,666080.83,666080.83,0.0,
+Niva Bupa Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing
+SBI General Insurance Company Limited,Q4,20252026,For the Quarter,TOTAL_SUM_MTP_QTR,PASS,94063.16,94063.15,0.010000000009313226,
+SBI General Insurance Company Limited,Q4,20252026,Upto the Quarter,TOTAL_SUM_MTP_YTD,PASS,300294.69,300294.69,0.0,
+Star Health and Allied Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'liability_premium' is missing
+Star Health and Allied Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'package_premium' is missing
+Star Health and Allied Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'motor_od_premium' is missing
+Star Health and Allied Insurance Company Limited,Q4,20252026,both,COMPLETENESS,WARN,,,,Metric 'total_premium' is missing

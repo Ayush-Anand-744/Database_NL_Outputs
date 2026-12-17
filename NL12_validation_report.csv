@@ -1,0 +1,613 @@
+company,quarter,year,lob,period,check_name,status,expected,actual,delta,note,source_file
+BGIL,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,868384.0,868384.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,2531.0,2531.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,870915.0,870915.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,1421615.0,1421615.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,5053.0,5053.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,918734.0,918734.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,918734.0,918734.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,1588529.0,1588529.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,2430577.0,2430577.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,157754.0,157754.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,2588331.0,2588331.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,4095614.0,4095614.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,284460.0,284460.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,2201124.0,2201124.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,53092.0,53092.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,2254216.0,2254216.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,3759813.0,3759813.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,105887.0,105887.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,3298960.0,3298960.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,160285.0,160285.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,3459245.0,3459245.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,5517229.0,5517229.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,289513.0,289513.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,3119855.0,3119855.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,53092.0,53092.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,3172947.0,3172947.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,5348341.0,5348341.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,105887.0,105887.0,0.0,,NL12_Q4_FY26_BajajGeneral.pdf
+BGIL,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_BajajGeneral.pdf
+ICICILombard,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,1302910.0,1302910.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,189960.0,189960.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,1492870.0,1492870.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,2130406.0,2130406.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,379823.0,379823.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,1282784.0,1282784.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,89767.0,89767.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,1372551.0,1372551.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,2201888.0,2201888.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,179453.0,179453.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,3862726.0,3862726.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,486531.0,486531.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,4349257.0,4349257.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,6460344.0,6460344.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,972829.0,972829.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,3738908.0,3738908.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,239318.0,239318.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,3978226.0,3978226.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,6494082.0,6494082.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,478455.0,478455.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,5165636.0,5165636.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,676491.0,676491.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,5842127.0,5842127.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,8590750.0,8590750.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,1352652.0,1352652.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,5021692.0,5021692.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,329085.0,329085.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,5350777.0,5350777.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,8695970.0,8695970.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,657908.0,657908.0,0.0,,NL12_Q4_FY26_ICICILombard.pdf
+ICICILombard,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,NL12_Q4_FY26_ICICILombard.pdf
+ACKO,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,68180.0,68180.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,10852.0,10852.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,79032.0,79032.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,116616.0,116616.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,19663.0,19663.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,50527.0,50527.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,16933.0,16933.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,67460.0,67460.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,101996.0,101996.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,32476.0,32476.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,253168.0,253168.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,48490.0,48490.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,301658.0,301658.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,521041.0,521041.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,87853.0,87853.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,172550.0,172550.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,56126.0,56126.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,228676.0,228676.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,348319.0,348319.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,112619.0,112619.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,321348.0,321348.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,59342.0,59342.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,380690.0,380690.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,637657.0,637657.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,107516.0,107516.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,223077.0,223077.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,73059.0,73059.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,296136.0,296136.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,450315.0,450315.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,145095.0,145095.0,0.0,,Consolidated_Q4_FY26_Acko.pdf
+ACKO,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_Acko.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,89560.0,89560.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,12756.0,12756.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,102316.0,102316.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,177688.0,177688.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,22096.0,22096.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,75207.0,75207.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,16079.0,16079.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,91286.0,91286.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,151100.0,151100.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,32128.0,32128.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,379057.0,379057.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,82487.0,82487.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,461544.0,461544.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,749606.0,749606.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,164894.0,164894.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,270165.0,270165.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,78885.0,78885.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,349050.0,349050.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,541976.0,541976.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,157798.0,157798.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,468617.0,468617.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,95243.0,95243.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,563860.0,563860.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,927294.0,927294.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,186990.0,186990.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,345372.0,345372.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,94964.0,94964.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,440336.0,440336.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,693076.0,693076.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,189926.0,189926.0,0.0,,Consolidated_Q4_FY26_AdityaBirla.pdf
+ADITYA_BIRLA,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_AdityaBirla.pdf
+CARE_HEALTH,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,134154.0,134154.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,19962.0,19962.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,154116.0,154116.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,339658.0,339658.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,39924.0,39924.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,124141.0,124141.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,32303.0,32303.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,156444.0,156444.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,401483.0,401483.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,64614.0,64614.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,426051.5,426051.5,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,109963.0,109963.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,536014.5,536014.5,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,1535075.0,1535075.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,165324.0,165324.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,302828.0,302828.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,44495.0,44495.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,347323.0,347323.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,1105375.0,1105375.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,88880.0,88880.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,559858.0,559858.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,102726.0,102726.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,662584.0,662584.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,1874733.0,1874733.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,205248.0,205248.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,427148.0,427148.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,76798.0,76798.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,503946.0,503946.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,1506858.0,1506858.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,153494.0,153494.0,0.0,,Consolidated_Q4_FY26_CareHealth.pdf
+CARE_HEALTH,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CareHealth.pdf
+CHOLA_MS,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,257781.0,257781.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,40570.0,40570.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,298351.0,298351.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,469447.0,469447.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,81079.0,81079.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,270884.0,270884.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,30213.0,30213.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,301097.0,301097.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,502033.0,502033.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,60284.0,60284.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,1399965.0,1399965.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,220304.0,220304.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,1620269.0,1620269.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,2549341.0,2549341.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,440301.0,440301.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,1399304.0,1399304.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,156063.0,156063.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,1555367.0,1555367.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,2593337.0,2593337.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,311404.0,311404.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,1657746.0,1657746.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,260874.0,260874.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,1918620.0,1918620.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,3018787.0,3018787.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,521380.0,521380.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,1670188.0,1670188.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,186276.0,186276.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,1856464.0,1856464.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,3095370.0,3095370.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,371688.0,371688.0,0.0,,Consolidated_Q4_FY26_CholaMandalam.pdf
+CHOLA_MS,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_CholaMandalam.pdf
+ECGC,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,1244800.61,1244800.61,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,88363.95999999999,88363.95999999999,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,1333164.57,1333164.57,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,2033686.6600000001,2033686.6600000001,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,170855.06,170855.06,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,1142505.89,1142505.89,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,84562.8,84562.8,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,1227068.69,1227068.69,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,1854250.5,1854250.5,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,163473.63,163473.63,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,437362.39,437362.39,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,31046.800000000003,31046.800000000003,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,468409.19,468409.19,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,714538.56,714538.56,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,60030.16,60030.16,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,513299.76,513299.76,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,37991.99,37991.99,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,551291.75,551291.75,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,833069.0700000001,833069.0700000001,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,73444.67,73444.67,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,1682163.0,1682163.0,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,119410.76,119410.76,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,1801573.76,1801573.76,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,2748225.2199999997,2748225.2199999997,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,230885.22,230885.22,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,1655805.65,1655805.65,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,122554.79,122554.79,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,1778360.44,1778360.44,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,2687319.5700000003,2687319.5700000003,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,236918.3,236918.3,0.0,,Consolidated_Q4_FY26_ECGC.pdf
+ECGC,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ECGC.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,19598.190000000002,19598.190000000002,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,2727.31,2727.31,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,22325.500000000004,22325.500000000004,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,39246.34,39246.34,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,5834.85,5834.85,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,21315.870000000003,21315.870000000003,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,118.82,118.82,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,21434.690000000002,21434.690000000002,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,43111.3,43111.3,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,950.42,950.42,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,7754.48,7754.48,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,1079.13,1079.13,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,8833.61,8833.61,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,15528.73,15528.73,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,2308.69,2308.69,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,1109.05,1109.05,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,6.18,6.18,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,1115.23,1115.23,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,2243.05,2243.05,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,49.44,49.44,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,27352.67,27352.67,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,3806.44,3806.44,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,31159.109999999997,31159.109999999997,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,54775.07,54775.07,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,8143.54,8143.54,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,22424.92,22424.92,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,125.0,125.0,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,22549.92,22549.92,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,45354.35,45354.35,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,999.86,999.86,0.0,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+GALAXY_HEALTH,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_GalaxyHealth.pdf
+MAGMA_HDI,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,124717.0,124717.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,14713.0,14713.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,139430.0,139430.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,247760.0,247760.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,23382.0,23382.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,136863.0,136863.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,7303.0,7303.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,144166.0,144166.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,276310.0,276310.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,6782.0,6782.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,627053.0,627053.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,73972.0,73972.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,701025.0,701025.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,1245687.0,1245687.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,117559.0,117559.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,619418.0,619418.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,33051.0,33051.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,652469.0,652469.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,1250526.0,1250526.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,30695.0,30695.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,751770.0,751770.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,88685.0,88685.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,840455.0,840455.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,1493447.0,1493447.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,140941.0,140941.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,756281.0,756281.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,40354.0,40354.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,796635.0,796635.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,1526836.0,1526836.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,37477.0,37477.0,0.0,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MAGMA_HDI,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_MagmaGeneral.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,64318.0,64318.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,7042.0,7042.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,71360.0,71360.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,126027.0,126027.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,14009.0,14009.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,55925.0,55925.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,1687.0,1687.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,57612.0,57612.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,111099.0,111099.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,2998.0,2998.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,184169.0,184169.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,63664.0,63664.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,247833.0,247833.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,365525.0,365525.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,106104.0,106104.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,131727.0,131727.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,15003.0,15003.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,146730.0,146730.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,259671.0,259671.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,17963.0,17963.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,248487.0,248487.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,70706.0,70706.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,319193.0,319193.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,491552.0,491552.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,120113.0,120113.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,187652.0,187652.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,16690.0,16690.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,204342.0,204342.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,370770.0,370770.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,20961.0,20961.0,0.0,,Consolidated_Q4_FY26_ManipalCigna.pdf
+MANIPAL_CIGNA,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ManipalCigna.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,4810.37,4810.37,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,2458.24,2458.24,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,7268.61,7268.61,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,7873.52,7873.52,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,4916.48,4916.48,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,5392.0599999999995,5392.0599999999995,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,2117.65,2117.65,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,7509.709999999999,7509.709999999999,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,10921.61,10921.61,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,5264.92,5264.92,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,3252.02,3252.02,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,1661.8700000000001,1661.8700000000001,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,4913.89,4913.89,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,6455.26,6455.26,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,3323.74,3323.74,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,137.94,137.94,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,67.35,67.35,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,205.29,205.29,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,279.4,279.4,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,134.7,134.7,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,8062.389999999999,8062.389999999999,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,4120.11,4120.11,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,12182.5,12182.5,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,16124.78,16124.78,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,8240.24,8240.24,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,5530.0,5530.0,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,2185.0,2185.0,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,7715.0,7715.0,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,11201.01,11201.01,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,5399.62,5399.62,0.0,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NARAYANA_HEALTH,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NarayanaHealth.pdf
+NAVI,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,10001.0,10001.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,4969.0,4969.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,14970.0,14970.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,24725.0,24725.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,5396.0,5396.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,8815.0,8815.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,4305.0,4305.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,13120.0,13120.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,22006.0,22006.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,5365.0,5365.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,11089.0,11089.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,20591.0,20591.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,31680.0,31680.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,47918.0,47918.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,30816.0,30816.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,28351.0,28351.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,9930.0,9930.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,38281.0,38281.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,61989.0,61989.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,7406.0,7406.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,20893.0,20893.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,25398.0,25398.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,46291.0,46291.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,72643.0,72643.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,36212.0,36212.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,37337.0,37337.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,14880.0,14880.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,52217.0,52217.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,83994.0,83994.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,12773.0,12773.0,0.0,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NAVI,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NaviGeneral.pdf
+NEWINDIA,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,1960702.0,1960702.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,265925.0,265925.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,2226627.0,2226627.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,7490.0,7490.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,,2226627.0,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,2048147.0,2048147.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,341109.0,341109.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,2389256.0,2389256.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,6189.0,6189.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,,2389256.0,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,4876317.0,4876317.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,602446.0,602446.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,5478763.0,5478763.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,19196.0,19196.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,,5478763.0,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,4839640.0,4839640.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,776421.0,776421.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,5616061.0,5616061.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,15066.0,15066.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,,5616061.0,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,6837019.0,6837019.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,868371.0,868371.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,7705390.0,7705390.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,26686.0,26686.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,,7705390.0,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,6887787.0,6887787.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,1117530.0,1117530.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,8005317.0,8005317.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,21255.0,21255.0,0.0,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,,8005317.0,,,Consolidated_Q4_FY26_NewIndia.pdf
+NEWINDIA,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NewIndia.pdf
+NIVABUPA,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,238173.0,238173.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,122633.0,122633.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,360806.0,360806.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,472831.0,472831.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,245010.0,245010.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,253792.0,253792.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,108200.0,108200.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,361992.0,361992.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,513980.0,513980.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,212853.0,212853.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,605368.0,605368.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,791.0,791.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,606159.0,606159.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,1207681.0,1207681.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,1577.0,1577.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,454937.0,454937.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,579.0,579.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,455516.0,455516.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,915011.0,915011.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,1156.0,1156.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,843541.0,843541.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,123424.0,123424.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,966965.0,966965.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,1680512.0,1680512.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,246587.0,246587.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,708729.0,708729.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,108779.0,108779.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,817508.0,817508.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,1428991.0,1428991.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,214009.0,214009.0,0.0,,Consolidated_Q4_FY26_NivaBupa.pdf
+NIVABUPA,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_NivaBupa.pdf
+SBI,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,365112.0,365112.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,9974.0,9974.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,375086.0,375086.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,237094.0,237094.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,19821.0,19821.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,452261.0,452261.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,452261.0,452261.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,333482.0,333482.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,1912798.0,1912798.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,153990.0,153990.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,2066788.0,2066788.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,3799697.0,3799697.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,307926.0,307926.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,1557901.0,1557901.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,145997.0,145997.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,1703898.0,1703898.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,3143922.0,3143922.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,291593.0,291593.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,2277910.0,2277910.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,163964.0,163964.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,2441874.0,2441874.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,4036791.0,4036791.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,327747.0,327747.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,2010162.0,2010162.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,145997.0,145997.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,2156159.0,2156159.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,3477404.0,3477404.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,291593.0,291593.0,0.0,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SBI,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_SBIGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,211678.0,211678.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,231456.0,231456.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,4552.64,4552.64,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,236008.64,236008.64,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,214591.0,214591.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,,4553.0,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,2355437.0,2355437.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,6607.0,6607.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,1184214.0,1184214.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,3302.0,3302.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,1187516.0,1187516.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,2182689.0,2182689.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,25214.0,25214.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,current,LT_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,current,ST_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,SKIP,,,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,2567115.0,2567115.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,6607.0,6607.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,current,ROW_COMPLETENESS,WARN,one of LT total / ST total / GT should be present,blank,,All top totals blank,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,1415669.0,1415669.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,7855.0,7855.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,1423524.0,1423524.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,2397280.0,2397280.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,25214.0,25214.0,0.0,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+SHRIRAM,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_ShriramGeneral.pdf
+STAR,Q4,2627,shareholders,current,LT_TOTAL_IDENTITY,PASS,522825.0,522825.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,current,ST_TOTAL_IDENTITY,PASS,228253.0,228253.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,current,GRAND_TOTAL_IDENTITY,PASS,751078.0,751078.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,current,LT_AGGREGATE_IDENTITY,PASS,965970.0,965970.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,current,ST_AGGREGATE_IDENTITY,PASS,240774.0,240774.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,prior,LT_TOTAL_IDENTITY,PASS,560602.0,560602.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,prior,ST_TOTAL_IDENTITY,PASS,157971.0,157971.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,prior,GRAND_TOTAL_IDENTITY,PASS,718573.0,718573.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,prior,LT_AGGREGATE_IDENTITY,PASS,1083672.0,1083672.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,prior,ST_AGGREGATE_IDENTITY,PASS,118179.0,118179.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,shareholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,current,LT_TOTAL_IDENTITY,PASS,870233.0,870233.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,current,ST_TOTAL_IDENTITY,PASS,379923.0,379923.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,current,GRAND_TOTAL_IDENTITY,PASS,1250156.0,1250156.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,current,LT_AGGREGATE_IDENTITY,PASS,1607839.0,1607839.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,current,ST_AGGREGATE_IDENTITY,PASS,400765.0,400765.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,prior,LT_TOTAL_IDENTITY,PASS,835758.0,835758.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,prior,ST_TOTAL_IDENTITY,PASS,235506.0,235506.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,prior,GRAND_TOTAL_IDENTITY,PASS,1071264.0,1071264.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,prior,LT_AGGREGATE_IDENTITY,PASS,1615561.0,1615561.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,prior,ST_AGGREGATE_IDENTITY,PASS,176183.0,176183.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,policyholders,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,current,LT_TOTAL_IDENTITY,PASS,1393056.0,1393056.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,current,ST_TOTAL_IDENTITY,PASS,608177.0,608177.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,current,GRAND_TOTAL_IDENTITY,PASS,2001233.0,2001233.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,current,LT_AGGREGATE_IDENTITY,PASS,2573809.0,2573809.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,current,ST_AGGREGATE_IDENTITY,PASS,641539.0,641539.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,current,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,prior,LT_TOTAL_IDENTITY,PASS,1396360.0,1396360.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,prior,ST_TOTAL_IDENTITY,PASS,393478.0,393478.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,prior,GRAND_TOTAL_IDENTITY,PASS,1789838.0,1789838.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,prior,LT_AGGREGATE_IDENTITY,PASS,2699233.0,2699233.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,prior,ST_AGGREGATE_IDENTITY,PASS,294362.0,294362.0,0.0,,Consolidated_Q4_FY26_StarHealth.pdf
+STAR,Q4,2627,total,prior,ROW_COMPLETENESS,PASS,one of LT total / ST total / GT should be present,present,,,Consolidated_Q4_FY26_StarHealth.pdf

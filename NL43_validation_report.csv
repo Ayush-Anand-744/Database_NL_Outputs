@@ -1,0 +1,211 @@
+company,quarter,year,lob,period,check_name,status,expected,actual,delta,note
+ICICI Lombard General Insurance Company Limited,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+ICICI Lombard General Insurance Company Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+ACKO General Insurance Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+ACKO General Insurance Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+ACKO General Insurance Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+ACKO General Insurance Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+ACKO General Insurance Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+ACKO General Insurance Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+ACKO General Insurance Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+ACKO General Insurance Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+ACKO General Insurance Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+ACKO General Insurance Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+ACKO General Insurance Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Aditya Birla Health Insurance Co. Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Care Health Insurance Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Care Health Insurance Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Care Health Insurance Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Care Health Insurance Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Care Health Insurance Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Care Health Insurance Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Care Health Insurance Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Care Health Insurance Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Care Health Insurance Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Care Health Insurance Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Care Health Insurance Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Care Health Insurance Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Cholamandalam MS General Insurance Company Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+ECGC Limited,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+ECGC Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+ECGC Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+ECGC Limited,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+ECGC Limited,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+ECGC Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+ECGC Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+ECGC Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+ECGC Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+ECGC Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+ECGC Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+ECGC Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+ECGC Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+ECGC Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+ECGC Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Galaxy Health Insurance Co Ltd,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Magma General Insurance Limited,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+Magma General Insurance Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Magma General Insurance Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Magma General Insurance Limited,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+Magma General Insurance Limited,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+Magma General Insurance Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Magma General Insurance Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Magma General Insurance Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Magma General Insurance Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Magma General Insurance Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Magma General Insurance Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Magma General Insurance Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Magma General Insurance Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Magma General Insurance Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Magma General Insurance Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+ManipalCigna Health Insurance Company Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Narayana Health Insurance Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Narayana Health Insurance Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Narayana Health Insurance Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Narayana Health Insurance Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Narayana Health Insurance Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Narayana Health Insurance Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Narayana Health Insurance Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Narayana Health Insurance Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Narayana Health Insurance Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Narayana Health Insurance Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Narayana Health Insurance Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Narayana Health Insurance Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Navi General Insurance Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Navi General Insurance Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Navi General Insurance Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Navi General Insurance Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Navi General Insurance Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Navi General Insurance Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Navi General Insurance Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Navi General Insurance Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Navi General Insurance Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Navi General Insurance Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Navi General Insurance Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+The New India Assurance Company,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+The New India Assurance Company,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+The New India Assurance Company,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+The New India Assurance Company,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+The New India Assurance Company,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+The New India Assurance Company,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+The New India Assurance Company,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+The New India Assurance Company,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+The New India Assurance Company,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+The New India Assurance Company,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+The New India Assurance Company,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+The New India Assurance Company,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+The New India Assurance Company,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+The New India Assurance Company,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+The New India Assurance Company,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Niva Bupa Health Insurance Company Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+SBI General Insurance Company Limited,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+SBI General Insurance Company Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+SBI General Insurance Company Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+SBI General Insurance Company Limited,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+SBI General Insurance Company Limited,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+SBI General Insurance Company Limited,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+SBI General Insurance Company Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+SBI General Insurance Company Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+SBI General Insurance Company Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+SBI General Insurance Company Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+SBI General Insurance Company Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+SBI General Insurance Company Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+SBI General Insurance Company Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+SBI General Insurance Company Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+SBI General Insurance Company Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Shriram General Insurance Company Limited,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Shriram General Insurance Company Limited,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Shriram General Insurance Company Limited,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Shriram General Insurance Company Limited,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Shriram General Insurance Company Limited,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Shriram General Insurance Company Limited,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Shriram General Insurance Company Limited,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Shriram General Insurance Company Limited,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Shriram General Insurance Company Limited,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Shriram General Insurance Company Limited,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Shriram General Insurance Company Limited,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,fire,current,COMPLETENESS,FAIL,,,,LOB 'fire' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,marine_cargo,current,COMPLETENESS,WARN,,,,LOB 'marine_cargo' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,marine_hull,current,COMPLETENESS,WARN,,,,LOB 'marine_hull' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,motor_od,current,COMPLETENESS,FAIL,,,,LOB 'motor_od' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,motor_tp,current,COMPLETENESS,FAIL,,,,LOB 'motor_tp' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,health,current,COMPLETENESS,FAIL,,,,LOB 'health' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,personal_accident,current,COMPLETENESS,WARN,,,,LOB 'personal_accident' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,travel_insurance,current,COMPLETENESS,WARN,,,,LOB 'travel_insurance' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,wc_el,current,COMPLETENESS,WARN,,,,LOB 'wc_el' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,public_product_liability,current,COMPLETENESS,WARN,,,,LOB 'public_product_liability' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,engineering,current,COMPLETENESS,WARN,,,,LOB 'engineering' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,aviation,current,COMPLETENESS,WARN,,,,LOB 'aviation' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,crop_insurance,current,COMPLETENESS,WARN,,,,LOB 'crop_insurance' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,other_segments,current,COMPLETENESS,WARN,,,,LOB 'other_segments' is missing
+Star Health and Allied Insurance Co. Ltd.,Q4,20252026,total_miscellaneous,current,COMPLETENESS,WARN,,,,LOB 'total_miscellaneous' is missing
